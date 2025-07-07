@@ -23,6 +23,7 @@ For example, you can set the lookback duration to 30 and it will retrieve all of
 * Product activity during lookback
 
 [link to code >>](https://github.com/MLT93/MCP/blob/main/templates/serverside/Misc_User_Info_and_Lookback_Prod_Activity/Misc_User_Info_and_Lookback_Prod_Activity.ts)
+
 [link to official site >>](https://developer.salesforce.com/docs/marketing/personalization/guide/personalization-template-system.html)
 
 <img src="" alt="Img Template" />
